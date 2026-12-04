@@ -7,7 +7,10 @@ def get_input(prompt):
     Return a string with surrounding whitespace removed, preserving spaces
     and punctuation within the response.
     """
-    pass
+    output = input(prompt)
+    while not output:
+        output = input(prompt)
+    return output.strip(" ")
 
 
 def png_filename(filename):
@@ -41,7 +44,7 @@ def main() -> None:
     After saving, print "Saved " followed by the final filename.
     Return nothing (None).
     """
-    pass
+    get_input("input something: ")
 
 
 if __name__ == "__main__":
