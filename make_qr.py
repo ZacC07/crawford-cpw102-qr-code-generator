@@ -19,7 +19,9 @@ def png_filename(filename):
     Keep an existing .png extension in any letter case: lab becomes lab.png,
     but lab.PNG stays lab.PNG. Do not prompt for input.
     """
-    pass
+    if filename[-4:].lower() != ".png":
+        return filename + ".png"
+    return filename
 
 
 def save_qr(content, filename):
